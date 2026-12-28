@@ -2,18 +2,15 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Fact-checked campus updates, department chats, a GPA calculator and an AI mentor for NUTECH students." />
+    <meta name="theme-color" content="#083F34" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>NUTECH Connect</title>
-    <!-- Dark background by default to prevent white flash in WebView! -->
-    <style>
-      html, body {
-        background-color: #131118;
-        margin: 0;
-        padding: 0;
-        color: #E2E0E6;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-      }
-    </style>
+    <script>
+      // Set the theme before the first paint, so dark mode never flashes white.
+      if (localStorage.getItem('isDarkTheme') === 'true') document.documentElement.classList.add('dark');
+    </script>
   </head>
   <body>
     <div id="root"></div>
